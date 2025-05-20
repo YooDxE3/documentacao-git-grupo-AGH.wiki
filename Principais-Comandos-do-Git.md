@@ -1,0 +1,6 @@
+- `git init`: Inicializa um repositório.
+- `git clone`: Clona um repositório.
+- `git add`: Adiciona arquivos ao staging.
+- `git commit`: Salva mudanças no repositório.
+- `git push`: Envia mudanças para o repositório remoto.
+- `git pull`: Puxa mudanças do repositório remoto.
